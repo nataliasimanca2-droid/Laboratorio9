@@ -1,0 +1,101 @@
+nav{
+    background-color: #a81818;
+  color: white; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    
+  }
+  
+    body{
+        background-color: rgb(240, 248, 255);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        margin: 0px;
+        padding: 20px;
+    }
+    .contenedor{
+      background-color: rgba(250, 248, 232, 0.747);
+      width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      border-radius:50px;
+      box-shadow: 0 0 10px ;
+    }
+
+  h1{
+      text-align: center;
+      color:rgba(170, 24, 14, 0.986)
+  }
+  label{
+      display: block ;
+      margin: 10px 10px 1px;
+      font-weight: bold;
+      color: #a81818;
+      font-size: 1em;
+      margin-bottom: 5px;
+    
+  }
+  input,textarea, select{
+      width: 100px;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 2px solid #a81818;
+      border-radius: 5px;
+      display: block;
+      box-sizing: border-box;
+  }
+
+  nav a{
+    text-decoration: none;
+    color: white;
+  }
+
+  nav a:hover {
+    color: black;
+  }
+
+  li{
+    margin: 20px;
+  }
+
+  ul,
+  ol{
+    margin-left: 10px;
+  }
+
+  table{
+    border-collapse: collapse;
+    background-color: rgb(243, 185, 185);
+  }
+
+  th,td{
+    text-align: center ;
+    
+  }
+  th{
+    background-color: #a81818;
+    color: white;
+  }
+
+  .formulario{
+    text-align: left;
+    margin-bottom: 10px;
+    
+
+  }
+
+  form{
+    width: 700px;
+    margin: 0;auto ;
+  }
+
+  textarea {
+    height: 80px ;
+    resize: none;
+    width: 80%;
+
+
+  }
+    
+    
